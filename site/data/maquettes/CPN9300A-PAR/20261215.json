@@ -1,0 +1,98 @@
+{
+ "title": "Titre RNCP Niveau 7 Designer d’expériences immersives, interactives et ludiques pour le jeu vidéo, la culture et la communication (MS)  (Cnam Paris)",
+ "code": "CPN9300A-PAR",
+ "total_credits": 75,
+ "url": "https://www.cnam-paris.fr/choisir-ma-formation/par-discipline/titre-rncp-niveau-7-designer-d-experiences-immersives-interactives-et-ludiques-pour-le-jeu-video-la-culture-et-la-communication-ms-cnam-paris--1635814.kjsp",
+ "years": [
+  {
+   "id": "y1",
+   "label": "Programme"
+  }
+ ],
+ "groups": [],
+ "items": [
+  {
+   "id": "i1",
+   "code": "USRS1F",
+   "title": "Conception et prototypage de jeux vidéo et d'expériences immersives, interactives, et ludiques",
+   "ects": 7,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/USRS1F/0"
+  },
+  {
+   "id": "i2",
+   "code": "USRS1G",
+   "title": "Scénarisation et direction artistique (visuelle et sonore) d’expériences immersives, interactives et ludiques",
+   "ects": 7,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/USRS1G/0"
+  },
+  {
+   "id": "i3",
+   "code": "USRS1H",
+   "title": "Design et processus R&D de dispositifs interactifs hybrides : objets connectés, jeux hybrides et expériences immersives USRS1H – XR – 7 ECTS",
+   "ects": 7,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/USRS1H/0"
+  },
+  {
+   "id": "i4",
+   "code": "USRS1J",
+   "title": "Processus R&D et méthodologie de recherche pour la direction de studio",
+   "ects": 2,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/USRS1J/0"
+  },
+  {
+   "id": "i5",
+   "code": "USRS1E",
+   "title": "Direction créative et R&D responsable pour un studio d'expériences immersives, interactives et ludiques",
+   "ects": 7,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/USRS1E/0"
+  },
+  {
+   "id": "i6",
+   "code": "UARS09",
+   "title": "Projet d'équipe",
+   "ects": 15,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/UARS09/0"
+  },
+  {
+   "id": "i7",
+   "code": "UA333B",
+   "title": "Stage en entreprise",
+   "ects": 30,
+   "year": "y1",
+   "group": null,
+   "offer": {},
+   "offer_notes": [],
+   "link": "https://www.cnam.fr/cnam/formation/UA333B/0"
+  }
+ ],
+ "modalities": [],
+ "meta": {
+  "type": "Titre RNCP",
+  "level_in": "Niveau 7 (Bac+5)",
+  "level_out": "Niveau 7 (Bac+5)"
+ }
+}
